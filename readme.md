@@ -79,3 +79,4 @@ An end-to-end customer analytics, segmentation, and predictive modeling web appl
 - After pushing any updates to `requirements.txt` or model artifacts, go to **Manage app → Reboot app** on Streamlit Cloud.
 
 ---
+live = https://rfm-clv-dashboard-2zh8ceflrydd9ivbyrsxtb.streamlit.app/
