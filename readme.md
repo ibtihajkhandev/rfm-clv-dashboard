@@ -55,7 +55,7 @@ An end-to-end customer analytics, segmentation, and predictive modeling web appl
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/rfm-clv-dashboard.git
+   git clone https://github.com/<ibtihajkhandev>/rfm-clv-dashboard.git
    cd rfm-clv-dashboard
    ```
 
@@ -79,9 +79,3 @@ An end-to-end customer analytics, segmentation, and predictive modeling web appl
 - After pushing any updates to `requirements.txt` or model artifacts, go to **Manage app → Reboot app** on Streamlit Cloud.
 
 ---
-
-## Future Improvements
-
-- Add a dedicated **Model Card** section displaying evaluation metrics (ROC-AUC, Precision/Recall, Silhouette Score, MAE/RMSE) and dataset date ranges.
-- Connect a live FX exchange rate API for dynamic `GBP` / `USD` / `PKR` conversion.
-- Add automated schema and version compatibility checks prior to model loading.
