@@ -55,7 +55,7 @@ An end-to-end customer analytics, segmentation, and predictive modeling web appl
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<ibtihajkhandev>/rfm-clv-dashboard.git
+   git clone https://github.com/ibtihajkhandev/rfm-clv-dashboard.git
    cd rfm-clv-dashboard
    ```
 
