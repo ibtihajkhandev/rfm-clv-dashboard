@@ -82,19 +82,20 @@ SEGMENT_COLORS = {
 SEGMENT_ACTIONS = {
     "Champions (VIP)": (
         "VIP Retention & Upsell",
-        "Is customer ko early product access, exclusive loyalty perks, aur referral bonuses offer karein. Inke liye personalized premium bundles sabse behtar kaam karte hain."
+        "Offer this customer early product access, exclusive loyalty perks, and referral bonuses. Personalized premium bundles work best for them."
     ),
     "Potential Loyalists": (
         "Nurture to VIP",
-        "Ye recently active hue hain. Inhein personalized product recommendations, 'spend X get Y off' offers, aur membership trial de kar frequent buyers banayein."
+        "They have recently become active. Turn them into frequent buyers by offering personalized product recommendations, 'spend X get Y off' deals, and a membership trial."
     ),
     "At Risk": (
         "Urgent Win-Back Campaign",
-        "Ye pehle achay buyers thay lekin ab inactive ho rahe hain. Inhein 'We Miss You' email ke saath time-limited discount coupon aur feedback survey bhejein."
+        "They used to be good buyers, but they are becoming inactive now. Send them a 'We Miss You' email along with a time-limited discount coupon and a feedback survey."
+
     ),
     "Lost / Hibernating": (
         "Low-Cost Re-engagement",
-        "In par heavy ad budget spend na karein. Sirf automated seasonal sale alerts ya clearance emails bhejein taake cost kam rahe."
+        "Do not spend a heavy ad budget on them. Only send automated seasonal sale alerts or clearance emails to keep costs low."
     )
 }
 
