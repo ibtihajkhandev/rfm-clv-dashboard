@@ -6,7 +6,10 @@ An interactive dashboard that tells a retailer **which customers are worth keepi
 
 <!-- Add screenshots here: -->
 <!-- ![Analytics dashboard](screenshots/dashboard.png) -->
+<img width="1351" height="688" alt="Screenshot 2026-12-24 205018" src="https://github.com/user-attachments/assets/7d075291-a21a-4ca1-a679-e343c2b7acb9" />
+
 <!-- ![Live predictor](screenshots/predictor.png) -->
+<img width="1347" height="634" alt="ml" src="https://github.com/user-attachments/assets/c24303cd-e540-4c66-8ddd-dfb098923000" />
 
 ---
 
