@@ -101,6 +101,3 @@ streamlit run app.py
 - Exchange rates are fixed approximations.
 - **Planned:** upload your own transaction CSV and get segments and predictions for your customers.
 
-## Data
-
-[Online Retail II (UCI)](https://archive.ics.uci.edu/dataset/502/online+retail+ii), licensed CC BY 4.0.
